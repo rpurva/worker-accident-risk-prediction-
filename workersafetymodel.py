@@ -1,7 +1,7 @@
-# ==========================================================
+
 # Worker Safety Accident Risk Prediction System
 # Author: Purva
-# Date: 14/02/2026
+
 
 import pandas as pd
 import numpy as np
@@ -177,3 +177,4 @@ sample_worker['Predicted_Risk'] = risk_map[pred[0]]
 sample_worker.to_csv('outputs/sample_prediction.csv', index=False)
 
 print("\n Project Execution Completed Successfully!")
+
